@@ -1,6 +1,10 @@
 # Ralphy Boy: SLRC 2024
 
+**1st Runners-Up, SLRC 2024**
+
 Firmware for an autonomous robot built for the Sri Lankan Robotics Challenge (SLRC) 2024. In one continuous run it follows lines in both directions, reads colours, detects metal, handles cubes, scans for towers and launches a ball.
+
+<img src="docs/robot.jpg" alt="The Ralphy Boy robot on a colour junction" width="480">
 
 ## Mission sequence
 
